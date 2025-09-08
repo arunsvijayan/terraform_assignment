@@ -1,0 +1,9 @@
+resource_group_name = "rg-arun-assignment"
+location            = "East US"
+vnet_name           = "vnet-arun-assignment"
+vnet_cidr           = "10.0.0.0/16"
+subnet_names        = ["subnet1", "subnet2", "subnet3"]
+subnet_prefixes     = ["10.0.1.0/24", "10.0.2.0/24", "10.0.3.0/24"]
+create_vm           = true
+subscription_id     = "b54b4eeb-e9a6-4f46-b1c1-6f4691cb9b72"
+#instance_count      = 1
